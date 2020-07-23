@@ -1,6 +1,9 @@
 <!--ToC-->
 * [LL LL awesome-browser-extensions-for-github](#ll-ll-awesome-browser-extensions-for-github)
 * [refined Github (lange Parameterliste )](#refined-github-lange-parameterliste-)
+  * [Links zu GitHub und MozillaDir](#links-zu-github-und-mozilladir)
+  * [usLog re-Para](#uslog--re-para)
+  * [Features](#features)
 * [saves all the domains you visit to avoid unnecessary http requests](#saves-all-the-domains-you-visit-to-avoid-unnecessary-http-requests)
 * [GitHub Issue Link Status](#github-issue-link-status)
 * [Download GitHub Directory](#download-github-directory)
