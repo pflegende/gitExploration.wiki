@@ -393,7 +393,7 @@ TextMarker Go allows to highlight the selected text. You have seven colors (pink
 
 You can also use keyboard shortcut to highlight the selection or jump to the highlighted text.
 
-*** THIS EXTENSION WILL NOT SAVE THE HIGHLIGHTED TEXT. YOU WILL NOT SEE THE HIGHLIGHT WHEN YOU VISIT THE SAME PAGE THE NEXT TIME. ***
+THIS EXTENSION WILL NOT SAVE THE HIGHLIGHTED TEXT. YOU WILL NOT SEE THE HIGHLIGHT WHEN YOU VISIT THE SAME PAGE THE NEXT TIME. 
 
 1. To hightlight selected text, you can:
 (a) Use context menu. There are two modes of context menu: (1) A submenu of colors; (2) A menu item "Mark The Selection". You can change color via toolbar button.
