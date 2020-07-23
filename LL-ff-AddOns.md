@@ -19,11 +19,35 @@
 
 # LL LL awesome-browser-extensions-for-github
 
+## repo on gh
 https://github.com/stefanbuck/awesome-browser-extensions-for-github
+
+## next2test aka wishlist
+
+### Codeflower
+
+Visualize GitHub repos as d3 force-directed graphs. The extension gives you a quick overview of the size and composition of any repo.
+https://github.com/code-flower
+
+## render-whitespace-on-github
+
+Are they tabs? Are they spaces? How many? Never wonder again!
+
+https://github.com/glebm/render-whitespace-on-github
+
+
+    Chrome WebStore: https://chrome.google.com/webstore/detail/ifdbipohclgnokjgpejhnbjdlgjkkhom
+    Firefox Add-on: https://addons.mozilla.org/en-GB/firefox/addon/render-whitespace-on-github
+
+## WySiWig
+
+https://github.com/ckeditor/github-writer
+
+ff:  https://addons.mozilla.org/en-US/firefox/addon/github-writer/
 
 # refined Github (lange Parameterliste )
 
-## Links zu GitHub und MozillaDir
+## repo on GitHub / link MozillaDir
 
 https://addons.mozilla.org/de/firefox/addon/refined-github-/?src=search
 https://github.com/sindresorhus/refined-github
