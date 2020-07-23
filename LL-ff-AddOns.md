@@ -64,6 +64,26 @@ Adds a link to your starred repositories on GitHub's navigation bar.
 ***
 
 
+Git Moji - Git commits enhancer
+Enhance your commits with emojis!
+https://gitlab.com/louisgrasset/git-moji
+:bug:
+
+***
+
+
+Table of Contents Generator for GitHub Wiki
+Generates ToC for GitHub wiki pages.
+Click the toolbar button on any GitHub wiki page's editing form (for example: https://github.com/clear-code/github-wiki-toc-generator/wiki/sample/_edit ), then a table of contents will be inserted.
+
+#Test:
+23 Juli 2020 12:38
+
+
+***
+
+
+
 ***
 GitLAB !!!
 'SpanTree - GitLab Tree
