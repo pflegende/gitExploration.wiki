@@ -19,10 +19,21 @@
 https://github.com/stefanbuck/awesome-browser-extensions-for-github
 
 # refined Github (lange Parameterliste )
+
+## Links zu GitHub und MozillaDir
+
 https://addons.mozilla.org/de/firefox/addon/refined-github-/?src=search
 https://github.com/sindresorhus/refined-github
 
-Features
+## usLog  re-Para
+
+repository-> code -> Button:File-Upl
+defa: noch da aber "aus" (reagiert nicht, kein dropdwon zu sehen)
+neu 23 Juli 2020 19:57 : parameter ausgestellt, File-Upload wieder sichtbar
+
+
+
+## Features
 
 Simplifies the GitHub interface and adds useful features
 Visit the Refined GitHub repo for an updated list of all features.
