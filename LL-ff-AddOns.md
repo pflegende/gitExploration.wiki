@@ -44,6 +44,24 @@ https://github.com/sindresorhus/refined-github/pull/951#issuecomment-358301513
 
 ***
 
+GitHub User Languages
+See the language usage breakdown of a User or Org right on their GitHub profile page.
+
+This pie chart shows a breakdown of the languages used in the public repositories owned by the User or Organisation.
+
+The chart uses GitHub's official language colours for each language, and each segment can be clicked to take you to a list of the repositories owned by the account in each language.
+
+Now you can see what languages a User or Org like to use all in a single place, right on their own profile!
+https://github.com/settings/tokens/new?description=GitHub%20User%20Languages&scopes=repo
+
+***
+
+
+GitHub Stars
+Adds a link to your starred repositories on GitHub's navigation bar.
+
+
+***
 
 
 ***
