@@ -1,7 +1,12 @@
 <!--ToC-->
 * [LL LL awesome-browser-extensions-for-github](#ll-ll-awesome-browser-extensions-for-github)
+  * [repo on gh](#repo-on-gh)
+  * [next2test aka wishlist](#next2test-aka-wishlist)
+    * [Codeflower](#codeflower)
+  * [render-whitespace-on-github](#render-whitespace-on-github)
+  * [WySiWig](#wysiwig)
 * [refined Github (lange Parameterliste )](#refined-github-lange-parameterliste-)
-  * [Links zu GitHub und MozillaDir](#links-zu-github-und-mozilladir)
+  * [repo on GitHub / link MozillaDir](#repo-on-github--link-mozilladir)
   * [usLog re-Para](#uslog--re-para)
   * [Features](#features)
 * [saves all the domains you visit to avoid unnecessary http requests](#saves-all-the-domains-you-visit-to-avoid-unnecessary-http-requests)
