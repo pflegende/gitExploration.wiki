@@ -93,7 +93,18 @@ https://github.com/clear-code/github-wiki-toc-generator/wiki/sample/_edit
 
 ***
 
+# Gitpod - Dev Environments in a Browser Tab
 
+Gitpod is the missing piece in modern development pipelines.
+
+Describe your dev environment as code and get a fully prebuilt, ready-to-code development environment for any GitLab, GitHub and Bitbucket project. We remove the burden of manual local setups and diverging environments, by applying the lessons learned from CI/CD to development environments.
+
+This extension adds a button to your GitLab, GitHub and Bitbucket projects to easily spin up a dev environment with a single click.
+
+Gitpod installation URL:
+https://gitpod.io
+
+***
 
 ***
 
