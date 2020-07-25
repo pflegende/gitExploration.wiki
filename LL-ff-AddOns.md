@@ -410,7 +410,14 @@ THIS EXTENSION WILL NOT SAVE THE HIGHLIGHTED TEXT. YOU WILL NOT SEE THE HIGHLIGH
 
 ***
 
-# 
+# awesome autocomplete - Add instant search capabilities to GitHub
+
+https://github.algolia.com/
+https://addons.mozilla.org/en-US/firefox/addon/github-awesome-autocomplete/
+https://github.com/algolia/github-awesome-autocomplete
+
+our comment to "depreciated"
+https://github.com/algolia/github-awesome-autocomplete/issues/97#issuecomment-663862199
 
 ***
 
