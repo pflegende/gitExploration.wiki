@@ -1,5 +1,6 @@
 also mismatch with docker and ipynb
 
+https://github.com/go-gitea/gitea  -> ipynb: https://webinstall.dev/gitea/
 
 https://github.com/pflegende?tab=repositories
 https://github.com/pflegende
